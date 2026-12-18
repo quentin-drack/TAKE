@@ -8,14 +8,23 @@ await run(async () => {
   await click("#s-new");
   await settled();
   await click("[data-kind=car]");
+  // Dismissing a beforeunload dialog cancels navigation. Do not wait for a
+  // canceled reload to time out, or limit real page loads to a fixed 1.5 s.
   let warned = false;
-  p.on("dialog", async (d) => {
-    warned = d.type() === "beforeunload";
-    await d.dismiss();
+  const dismissed = new Promise((resolve) => {
+    p.once("dialog", async (d) => {
+      warned = d.type() === "beforeunload";
+      await d.dismiss();
+      if (warned) resolve();
+    });
   });
-  await p.reload({ timeout: 1500 }).catch((e) => {
-    if (!warned) throw e;
-  });
+  await Promise.race([
+    dismissed,
+    p.reload({ waitUntil: "commit" }).catch((e) => {
+      if (!warned) throw e;
+      return dismissed;
+    }),
+  ]);
   if (warned) {
     await settled();
     await p.reload();

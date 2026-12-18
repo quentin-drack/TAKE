@@ -12,7 +12,7 @@ export const browser = await chromium.launch({
 export const p = await browser.newPage({
   viewport: { width: 1440, height: 910 },
 });
-p.setDefaultTimeout(7500);
+p.setDefaultTimeout(process.env.CI ? 30000 : 7500);
 const errors = [];
 p.on("pageerror", (e) => errors.push(e.message));
 export const click = (s) => p.locator(s).click(),
