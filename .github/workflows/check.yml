@@ -1,0 +1,24 @@
+name: TAKE
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Check the committed desktop extension before rebuilding
+        run: node scripts/check.mjs --bundle
+      - run: npm run build:all
+      - name: Detect out-of-date editor and MCP files
+        run: git diff --exit-code --stat -- TAKE.html mcp/local.cjs mcp/server.cjs mcp/NOTICES.txt
+      - run: npm run test:access
+      - run: npm test
+      - run: npm run package:mcp
+      - run: npm run archive

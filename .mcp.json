@@ -1,0 +1,5 @@
+{
+ "mcpServers": {
+   "take-studio": { "type":"stdio", "command":"node", "args":["mcp/server.cjs"] }
+ }
+}

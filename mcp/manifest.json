@@ -1,0 +1,22 @@
+{
+  "manifest_version": "0.3",
+  "name": "take-studio",
+  "display_name": "TAKE Studio",
+  "version": "0.5.3",
+  "author": {
+    "name": "Quentin Drack"
+  },
+  "description": "Compose 3D shots with Claude, check your framing in TAKE and export MP4 previews.",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "mcp/server.cjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/mcp/server.cjs"
+      ]
+    }
+  },
+  "tools_generated": true
+}
