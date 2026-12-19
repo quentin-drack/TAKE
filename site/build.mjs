@@ -36,6 +36,7 @@ function page(slug,source,title,description,entity) {
 <title>${title}</title>
 <meta name="description" content="${description}">
 <meta name="author" content="Quentin Drack">
+${slug ? '' : '<meta name="google-site-verification" content="rOEtx7u4fb5PDZ-AQCHZJ7q37Cl-_qxYjKhPVsYmxh8">'}
 <meta name="theme-color" content="#0e1011">
 <link rel="canonical" href="${canonical}">
 <link rel="icon" href="${root}icon.svg">
