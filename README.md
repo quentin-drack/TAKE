@@ -1,10 +1,26 @@
 # TAKE Studio by Quentin Drack
 
-**Direct your shots before you generate them.** Draw a camera path in 3D, preview the framing and export a silent MP4. Work offline in your browser, on your own or with an optional AI assistant.
+**Draw your camera move before you generate the video.** TAKE Studio is a free, open-source 3D camera path editor for film previsualization and AI video. Import a model, draw a path by hand, check the framing and export a silent MP4.
 
-Public beta 0.5.3 · [Get the editor](#download-and-install) · [Watch the 45-second demo](docs/media/TAKE.mp4) · [User guide](GUIDE.md)
+**[Try the editor](https://grecow.github.io/TAKE/TAKE.html)** · **[Download for offline use](https://github.com/grecow/TAKE/releases/download/v0.5.3/TAKE.html)** · **[Compare the shots](https://grecow.github.io/TAKE/)**
+
+Public beta 0.5.3 · Desktop Chrome · No account or API key needed · [Installation](#download-and-install) · [Guide](GUIDE.md)
+
+## First Light · From 3D to video
+
+[![First Light · TAKE Studio by Quentin Drack. Original TAKE footage on the left and the Kling O3 edit on the right.](examples/first-light/First-Light.gif)](https://grecow.github.io/TAKE/first-light/)
+
+**[Watch the film with sound · 10 s](examples/first-light/First-Light-Quentin-Drack.mp4)** · [Before and after](examples/first-light/First-Light-Before-After-Quentin-Drack.mp4) · [Silent 3D source](examples/first-light/First-Light-Source.mp4)
+
+TAKE supplied the four shots, camera moves and timing. We paid **US$1.26** for one external Kling O3 edit that reimagined the canyon, pilot and drone. The final cut came back six frames early. We timed the viewfinder and sound to that cut, then added credits locally.
+
+You can change the flight path and render the 3D sequence for free. [Get the scene, reference image and prompts](FIRST-LIGHT.md) · [See the finishing steps](FIRST-LIGHT.md#after-export)
+
+## Draw a camera path
 
 [![Draw a curved camera path by hand and watch the framing change in the live viewfinder](docs/media/Draw-Camera-Path.gif)](docs/media/TAKE.mp4)
+
+[Watch the 45-second walkthrough](docs/media/TAKE.mp4) · [Get the editable drone shot](https://grecow.github.io/TAKE/#workflow)
 
 ## Make your first shot
 
@@ -32,19 +48,9 @@ The walkthrough uses scripted Model Context Protocol (MCP) calls and replayed mo
 
 [Codex, Gemini CLI and LM Studio](ASSISTANTS.md) · [Claude](CLAUDE-MCP.md) · [Local models](ASSISTANTS.md#local-models-without-tool-calling) · **[Which clients have been tested?](ASSISTANTS.md#verification-by-client)**
 
-## First Light · From 3D to video
-
-[![First Light · TAKE Studio by Quentin Drack. Original TAKE footage on the left and the Kling O3 edit on the right.](examples/first-light/First-Light.gif)](examples/first-light/First-Light-Quentin-Drack.mp4)
-
-**[Watch the film with sound · 10 s](examples/first-light/First-Light-Quentin-Drack.mp4)** · [Before and after](examples/first-light/First-Light-Before-After-Quentin-Drack.mp4) · [Silent 3D source](examples/first-light/First-Light-Source.mp4)
-
-TAKE supplied the four shots, camera moves and timing. We paid **US$1.26** for one external Kling O3 edit that reimagined the canyon, pilot and drone. The final cut came back six frames early. We timed the viewfinder and sound to that cut, then added credits locally.
-
-You can change the flight path and render the 3D sequence for free. [Get the scene, reference image and prompts](FIRST-LIGHT.md) · [See the finishing steps](FIRST-LIGHT.md#after-export)
-
 ## Download and install
 
-**[Get TAKE.html · about 1.2 MB](TAKE.html)**. On GitHub, select **Download raw file**. Open the saved file in desktop Chrome. The standalone editor runs offline without an account, Node.js or an API key. **Blender is optional.** If you use it, export a self-contained GLB.
+**[Get TAKE.html · about 1.2 MB](https://github.com/grecow/TAKE/releases/download/v0.5.3/TAKE.html)**. Open the saved file in desktop Chrome. The standalone editor runs offline without an account, Node.js or an API key. **Blender is optional.** If you use it, export a self-contained GLB.
 
 For all examples, the MCP server and source, choose **Code → Download ZIP** and extract it first. Run commands from the folder containing `package.json`.
 

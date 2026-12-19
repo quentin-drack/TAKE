@@ -1,6 +1,6 @@
 # First Light · TAKE Studio by Quentin Drack
 
-[Watch the film with sound](examples/first-light/First-Light-Quentin-Drack.mp4) · [Compare both versions on a phone](examples/first-light/First-Light-Before-After-Quentin-Drack.mp4) · [Watch the silent 3D source](examples/first-light/First-Light-Source.mp4)
+[Interactive slider](https://grecow.github.io/TAKE/) · [Watch on mobile](https://grecow.github.io/TAKE/first-light/) · [Watch the film with sound](examples/first-light/First-Light-Quentin-Drack.mp4) · [Compare both versions on a phone](examples/first-light/First-Light-Before-After-Quentin-Drack.mp4) · [Watch the silent 3D source](examples/first-light/First-Light-Source.mp4)
 
 [![The pilot switches on Kibo. The camera pulls back, cuts to the drone’s view and follows it through a ring. TAKE on the left, Kling on the right.](examples/first-light/First-Light.gif)](examples/first-light/First-Light-Before-After-Quentin-Drack.mp4)
 

@@ -50,6 +50,7 @@ for (const f of [
   "src",
   "mcp",
   "scripts",
+  "site",
   "tests",
   "examples",
   "docs/media",

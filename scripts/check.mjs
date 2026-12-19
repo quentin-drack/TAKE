@@ -26,11 +26,11 @@ assert(text("TAKE.html").includes('name="take-version" content="' + v + '"'));
 assert(text("NOTICES.txt").startsWith(text("LICENSE").trim()));
 let previous = -1;
 for (const part of [
+  "examples/first-light/First-Light.gif",
   "docs/media/Draw-Camera-Path.gif",
   "## Make your first shot",
   "docs/media/studio.jpg",
   "docs/media/Codex-Camera.gif",
-  "examples/first-light/First-Light.gif",
   "## Download and install",
 ]) {
   const offset = readme.indexOf(part);

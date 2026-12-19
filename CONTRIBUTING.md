@@ -68,3 +68,11 @@ After building, run `npm run test:stress` with Chrome. It covers keyframes, a GL
 - `TAKE_EXPORT_COUNT=200 node tests/dense.mjs` renders 200 clips of 24 frames each in one tab. Allow around 50 MiB for retained videos. Compare decoded frame hashes using `ffmpeg -v error -i dense-1.mp4 -pix_fmt rgb24 -f framemd5 -` for each output.
 
 The test compares every key and visibility flag after reload. Memory readings measure JavaScript heap in MiB after forced garbage collection. Click times cover synchronous handling only. Rendering and asynchronous saves are separate.
+
+## Website
+
+After `npm ci`, run `node site/build.mjs` from the repository root. This assembles only the public files for [GitHub Pages](https://grecow.github.io/TAKE/) in `dist/pages/`, including the committed editor and the credited films. Run this after the app build because Vite empties its output directory. Preview with `npx vite preview --outDir dist/pages`. Use a server supporting HTTP range requests for seeking in MP4 files.
+
+Check the divider, a first click on the third thumbnail, playback, and keyboard navigation. Download the drone scene and drop it into the editor. The project should show **03 - First sight POV** and 238 objects. Confirm the stacked video, captions and download on the First Light page. The divider uses the crop positions and timing of the 1080 × 1352 comparison. Check them again if the film changes.
+
+The public site is served from the root of the separate `gh-pages` branch. Maintainers can refresh that branch from the contents of `dist/pages/` after reviewing the diff. Keep campaign drafts and traffic data out of both branches.
