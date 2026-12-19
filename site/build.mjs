@@ -1,6 +1,6 @@
 // Run from the repository root. Only public, allowlisted files go into dist/pages.
 import {mkdirSync, readFileSync, writeFileSync, copyFileSync, rmSync} from "node:fs";
-const base = "https://grecow.github.io/TAKE/";
+const base = "https://quentin-drack.github.io/TAKE/";
 const read = f=>readFileSync(f,"utf8");
 const {version} = JSON.parse(read("package.json"));
 const out = "dist/pages/";
@@ -27,7 +27,7 @@ for (const [to,from] of Object.entries(files)) copyFileSync(from,out+to);
 function page(slug,source,title,description,entity) {
   const root = slug?"../":"./";
   const canonical = base+slug;
-  const repo = "https://github.com/grecow/TAKE";
+  const repo = "https://github.com/quentin-drack/TAKE";
   const body = read("site/"+source+".html").replaceAll("{{version}}",version);
   writeFileSync(out+slug+"index.html",`<!doctype html>
 <html lang="en"><head>
