@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAKE Studio — Free 3D Camera Path Editor</title>
+<meta name="description" content="Draw camera moves in a 3D scene, preview shots and export a silent MP4 offline. Try the open-source editor or compare a drone sequence with a Kling O3 edit.">
+<meta name="author" content="Quentin Drack">
+<meta name="theme-color" content="#0e1011">
+<link rel="canonical" href="https://grecow.github.io/TAKE/">
+<link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./space.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:title" content="TAKE Studio — Free 3D Camera Path Editor">
+<meta property="og:description" content="Draw camera moves in a 3D scene, preview shots and export a silent MP4 offline. Try the open-source editor or compare a drone sequence with a Kling O3 edit.">
+<meta property="og:url" content="https://grecow.github.io/TAKE/">
+<meta property="og:site_name" content="TAKE Studio by Quentin Drack">
+<meta property="og:image" content="https://grecow.github.io/TAKE/social.jpg">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="First Light drone in TAKE Studio 3D and after the Kling O3 edit.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://grecow.github.io/TAKE/social.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TAKE Studio","applicationCategory":"MultimediaApplication","operatingSystem":"Desktop Chrome","softwareVersion":"0.5.3","downloadUrl":"https://grecow.github.io/TAKE/TAKE.html","license":"https://grecow.github.io/TAKE/LICENSE.txt","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"url":"https://grecow.github.io/TAKE/","description":"Draw camera moves in a 3D scene, preview shots and export a silent MP4 offline. Try the open-source editor or compare a drone sequence with a Kling O3 edit.","creator":{"@type":"Person","name":"Quentin Drack"}}</script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a href="./" class="brand"><img width="35" height="35" alt="" src="./icon.svg">TAKE Studio <small>by Quentin Drack</small></a>
+<nav aria-label="Main"><a class="extra" href="./#workflow">How it works</a><a href="./first-light/">First Light</a><a class="guide" href="./#mcp">MCP</a><a class="gh" href="https://github.com/grecow/TAKE">GitHub ↗</a></nav></header>
+<main id="main">
+<section class="hero">
+  <div class="message">
+    <p class="eyebrow"><i></i> Open-source 3D camera path editor</p>
+    <h1>Draw your<br>camera <em>move.</em></h1>
+    <p class="lead">Sketch a path around your 3D scene, preview the shot and export an MP4. Plan a film or give an AI video model a reference it can follow.</p>
+    <div class="actions">
+      <a class="button primary watch" href="first-light/">Watch comparison <span aria-hidden="true">▶</span></a>
+      <a class="button primary launch" href="TAKE.html">Open editor <span aria-hidden="true">↗</span></a>
+      <a class="button" download href="TAKE.html">Download HTML <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="note">Free · No account · Works offline after download</p>
+    <p class="mobile">Watch the film here. Use desktop Chrome to edit in 3D.</p>
+  </div>
+  <div class="demo" id="compare">
+    <div class="eyebrow slate"><span>First Light <b>/</b> 01–04</span><span>10 SEC <b>·</b> 24 FPS</span></div>
+    <div class="stage">
+      <canvas width="1080" height="608" aria-label="Drag to compare the original 3D drone shot on the left with the Kling O3 edit on the right."></canvas>
+      <video hidden playsinline preload="none" src="first-light.mp4" aria-label="First Light comparison"></video>
+      <span class="tag original">TAKE 3D</span><span class="tag edit">Kling O3</span>
+      <div class="bar"><span aria-hidden="true">‹ ›</span></div>
+      <input id="wipe" aria-label="Percentage of original 3D visible" type="range" min="0" max="100" value="44">
+    </div>
+    <div class="transport">
+      <button id="play" aria-label="Play comparison" title="Play comparison"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 2v16l13-8z"/></svg></button>
+      <output for="seek" id="timer">01:12</output>
+      <input aria-label="Video frame" type="range" id="seek" min="0" max="239" value="36">
+      <span>10:00</span>
+      <button id="sound" aria-label="Mute sound" title="Mute sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg></button>
+    </div>
+    <div class="shots" aria-label="Jump to a shot">
+      <button data-frame="36" aria-pressed="true"><img src="shot1.jpg" alt=""><span>01 <b>Ignition</b></span></button>
+      <button data-frame="83" aria-pressed="false"><img src="shot2.jpg" alt=""><span>02 <b>Lift-off</b></span></button>
+      <button data-frame="159" aria-pressed="false"><img src="shot3.jpg" alt=""><span>03 <b>Drone POV</b></span></button>
+      <button data-frame="220" aria-pressed="false"><img src="shot4.jpg" alt=""><span>04 <b>Breakaway</b></span></button>
+    </div>
+    <div class="hint"><span role="status" id="status">Drag the divider or pick a shot.</span><a href="first-light/">Watch the full comparison ↗</a></div>
+    <noscript><a href="first-light/">Play the film without JavaScript →</a></noscript>
+  </div>
+</section>
+<section class="feature" id="workflow">
+  <div>
+    <p class="eyebrow">01 &nbsp; / &nbsp; Camera choreography</p>
+    <h2>Go from a line<br>to a shot.</h2>
+    <p>Drop in a GLB, glTF, OBJ, FBX or STL model. Choose <strong>Draw</strong> and trace the camera’s path. Move a point to change its height or adjust the lens to reframe your subject.</p>
+    <p>Switch to <strong>Camera</strong> and press <kbd>Space</kbd>. Save an editable scene or export a silent MP4 at 24 fps.</p>
+    <a class="textlink" href="03-first-sight.take.json" download>Download the drone scene ↓</a>
+    <p class="note">Drop the JSON file into the editor to change the flight.</p>
+  </div>
+  <figure><img src="draw.gif" alt="A curved camera path drawn by hand around a character in TAKE with the framing visible in the viewfinder." loading="lazy"><figcaption>Draw mode &nbsp; / &nbsp; Camera preview</figcaption></figure>
+</section>
+<section class="feature reverse">
+  <div>
+    <p class="eyebrow">02 &nbsp; / &nbsp; Video to video</p>
+    <h2>What did Kling keep?</h2>
+    <p>We sent four shots to Kling O3 in a single 10-second video. The first two cuts landed on cue. The final cut came six frames early.</p>
+    <p>That external edit cost US$1.26 in this experiment. TAKE runs independently and never submits a generation for you.</p>
+    <a class="textlink" href="first-light/">See the edit, prompts and timing ↗</a>
+  </div>
+  <figure><a href="first-light/"><img src="flight.jpg" alt="Watch the flight through a canyon gate in First Light." loading="lazy"></a><figcaption>First Light &nbsp; / &nbsp; Kling O3 edit</figcaption></figure>
+</section>
+<section class="feature" id="mcp">
+  <div>
+    <p class="eyebrow">03 &nbsp; / &nbsp; Optional MCP server</p>
+    <h2>Try another angle.</h2>
+    <p>Ask an assistant to duplicate a shot and follow the drone. Review the framing, move the camera by hand or protect your favorite take.</p>
+    <p>Use Node.js 24 and the local workspace for MCP. Cloud assistants may receive scene data and preview images.</p>
+    <a class="textlink" href="https://github.com/grecow/TAKE/blob/main/ASSISTANTS.md">Connect Codex, Claude or Gemini CLI ↗</a>
+  </div>
+  <figure><img loading="lazy" src="codex.gif" alt="Recorded MCP calls adjusting a duplicate of the Awakening shot."><figcaption>Scripted tool call replay &nbsp; / &nbsp; <a href="https://github.com/grecow/TAKE/blob/main/DEMO.md">Recording notes ↗</a></figcaption></figure>
+</section>
+<section class="closing">
+  <p class="eyebrow">TAKE Studio · Public beta 0.5.3</p>
+  <h2>Make your first shot.</h2>
+  <p>Use desktop Chrome with WebGL 2. MP4 export requires WebCodecs with H.264 support. The standalone editor needs no installation, Blender or API key. Download the HTML file to work offline.</p>
+  <div class="actions"><a class="button primary" href="TAKE.html">Open editor ↗</a><a class="button" href="https://github.com/grecow/TAKE/releases/tag/v0.5.3">All downloads ↗</a></div>
+</section>
+</main>
+<script src="compare.js" defer></script>
+
+<footer><span>TAKE Studio by Quentin Drack</span><nav aria-label="Resources"><a href="https://github.com/grecow/TAKE/blob/main/GUIDE.md">Guide</a><a href="https://github.com/grecow/TAKE/issues">Feedback</a><a href="https://github.com/grecow/TAKE/blob/main/MEDIA.md">Media credits</a><a href="./NOTICES.txt">Licenses</a></nav></footer>
+</body></html>
