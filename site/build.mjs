@@ -66,7 +66,7 @@ page("", "home","TAKE Studio — Free 3D Camera Path Editor",
   {"@type":"SoftwareApplication",name:"TAKE Studio",applicationCategory:"MultimediaApplication",operatingSystem:"Desktop Chrome",softwareVersion:version,downloadUrl:base+"TAKE.html",license:base+"LICENSE.txt",offers:{"@type":"Offer",price:0,priceCurrency:"USD"}});
 page("first-light/","film","First Light — 3D Camera Movement in Kling O3 | TAKE Studio",
   "Compare four 3D shots with a Kling O3 video edit in 10 seconds. Download the drone camera path, read the prompt and see which cut changed.",
-  {"@type":"VideoObject",name:"First Light — TAKE Studio and Kling O3 comparison",thumbnailUrl:base+"compare.jpg",uploadDate:"2026-12-18T21:23:30Z",duration:"PT10S",contentUrl:base+"first-light.mp4"});
+  {"@type":"VideoObject",name:"First Light — TAKE Studio and Kling O3 comparison",thumbnailUrl:base+"compare.jpg",uploadDate:"2026-12-18T21:23:30Z",duration:"PT10S",contentUrl:base+"first-light.mp4?v=2"});
 writeFileSync(out+"sitemap.xml",`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>${base}</loc></url><url><loc>${base}first-light/</loc></url>

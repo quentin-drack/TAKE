@@ -12,7 +12,7 @@ Public beta 0.5.3 · Desktop Chrome · No account or API key needed · [Installa
 
 **[Watch the film with sound · 10 s](examples/first-light/First-Light-Quentin-Drack.mp4)** · [Before and after](examples/first-light/First-Light-Before-After-Quentin-Drack.mp4) · [Silent 3D source](examples/first-light/First-Light-Source.mp4)
 
-TAKE supplied the four shots, camera moves and timing. We paid **US$1.26** for one external Kling O3 edit that reimagined the canyon, pilot and drone. The final cut came back six frames early. We timed the viewfinder and sound to that cut, then added credits locally.
+TAKE supplied the four shots, camera moves and timing. We paid **US$1.26** for one external Kling O3 edit that reimagined the canyon, pilot and drone. The final cut came back six frames early. We removed a stray background drone in post, kept the original cut timing and added sound and credits. The finished film also includes a viewfinder overlay.
 
 You can change the flight path and render the 3D sequence for free. [Get the scene, reference image and prompts](FIRST-LIGHT.md) · [See the finishing steps](FIRST-LIGHT.md#after-export)
 
